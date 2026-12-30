@@ -17,9 +17,11 @@ Innovative Software Solutions | SaaS Products | AI & Automation
 
 ## About Us
 
-VIMAX Ventures is a software development and digital innovation company based in Puducherry, India.
+VIMAX Ventures is a software company in Puducherry, India. We build custom software, SaaS products and automation for growing businesses.
 
-We focus on building scalable software solutions, SaaS platforms, intelligent automation systems and digital products that help businesses simplify operations and accelerate growth.
+Our product, VIMAX Office Assist, is live. It brings customers, projects, employees, invoices and support into one workspace. It is made for agencies, IT firms and consultancies.
+
+Want to see it or discuss a project? Email info@vimaxventures.com or visit https://vimaxventures.com
 
 ## Our Services
 
