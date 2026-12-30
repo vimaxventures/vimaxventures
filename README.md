@@ -3,7 +3,7 @@
 
 <img src="https://github.com/vimaxventures.png" width="130" alt="VIMAX VENTURES Logo"/>
 
-# VIMAX VENTURES
+# VIMAX Ventures
 
 ### Think. Innovate. Accelerate.
 
@@ -17,7 +17,7 @@ Innovative Software Solutions | SaaS Products | AI & Automation
 
 ## About Us
 
-VIMAX VENTURES is a software development and digital innovation company based in Puducherry, India.
+VIMAX Ventures is a software development and digital innovation company based in Puducherry, India.
 
 We focus on building scalable software solutions, SaaS platforms, intelligent automation systems and digital products that help businesses simplify operations and accelerate growth.
 
@@ -83,7 +83,6 @@ Discover how VIMAX Office Assist simplifies business operations through one conn
 | Platform | Official Link |
 |---|---|
 | Website | [VIMAX VENTURES](https://vimaxventures.com) |
-| Instagram | [@vimaxventures](https://instagram.com/vimaxventures) |
 | Facebook | [VIMAX VENTURES](https://facebook.com/vimaxventures) |
 | YouTube | [@VimaxVentures](https://youtube.com/@VimaxVentures) |
 | X | [@vimaxventures](https://x.com/vimaxventures) |
@@ -102,13 +101,13 @@ Discover how VIMAX Office Assist simplifies business operations through one conn
 - **Phone:** +91 7449186778
 - **WhatsApp:** +91 7449186778
 - **Website:** https://vimaxventures.com
-- **Address:** No. 4, East Car Street, Villianur, Puducherry – 605110, India.
+- **Address:** No. 2, East Car Street, Villianur, Puducherry – 605110, India.
 
 ---
 
 <div align="center">
 
-### VIMAX VENTURES
+### VIMAX Ventures
 
 **Think. Innovate. Accelerate.**
 
